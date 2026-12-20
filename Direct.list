@@ -11,5 +11,7 @@ DOMAIN-KEYWORD,nana
 DOMAIN-KEYWORD,br
 DOMAIN-KEYWORD,sportsteam
 
+DOMAIN-KEYWORD,jgdhds
+
 # IP段匹配
 #IP-CIDR,219.146.1.66/32,no-resolve
